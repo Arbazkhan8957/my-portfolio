@@ -1,0 +1,158 @@
+:root {
+  --bg-outer: #f3f4f8;
+  --card-bg: #ffffff;
+
+  --text-main: #1f1f1f;
+  --text-sub: #6b7280;
+
+  --overlay: rgba(0, 0, 0, 0.4);
+
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  --shadow-hover: 0 25px 60px rgba(0, 0, 0, 0.18);
+
+  --radius: 18px;
+}
+
+.dark-mode {
+  --bg-outer: #0d1117;
+  --card-bg: #161b22;
+
+  --text-main: #ffffff;
+  --text-sub: #9ca3af;
+
+  --overlay: rgba(0, 0, 0, 0.6);
+
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  --shadow-hover: 0 25px 60px rgba(37, 117, 252, 0.25);
+}
+
+.podcast-section {
+  width: 100%;
+  padding: 80px 40px 60px;
+  background: var(--bg-outer);
+  box-sizing: border-box;
+}
+
+.podcast-header {
+  text-align: left;
+  max-width: 700px;
+  margin-bottom: 30px;
+}
+
+.podcast-header-title {
+  font-size: 54px;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 10px;
+}
+
+.podcast-header-subtitle {
+  color: var(--text-sub);
+  font-size: 18px;
+}
+
+.podcast-container {
+  display: flex;
+}
+
+.podcast-image {
+  position: relative;
+  width: 100%;
+  max-width: 700px;
+  height: 440px;
+
+  border-radius: var(--radius);
+  overflow: hidden;
+
+  background: url("../../assets/images/podcast-bg.jpg") center/cover no-repeat;
+
+  cursor: pointer;
+  box-shadow: var(--shadow);
+}
+
+.podcast-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--overlay);
+  opacity: 0.6;
+
+  pointer-events: none; 
+}
+
+.play-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 80px;
+  height: 80px;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+.podcast-player {
+  width: 100%;
+  max-width: 700px;
+  margin-top: 30px;
+
+  position: relative;
+  z-index: 10; 
+
+  border-radius: var(--radius);
+  background: var(--card-bg);
+  box-shadow: var(--shadow);
+
+  overflow: visible; 
+}
+
+.podcast-player iframe {
+  width: 100%;
+  height: 200px;
+  min-height: 150px; 
+  border: none;
+  display: block;
+  pointer-events: auto;
+}
+
+
+@media (max-width: 1024px) {
+  .podcast-header-title {
+    font-size: 42px;
+  }
+
+  .podcast-image {
+    height: 380px;
+  }
+}
+
+@media (max-width: 768px) {
+  .podcast-section {
+    padding: 60px 20px;
+  }
+
+  .podcast-header-title {
+    font-size: 34px;
+  }
+
+  .podcast-image {
+    height: 300px;
+  }
+
+  .podcast-player iframe {
+    height: 180px;
+  }
+}
+
+@media (max-width: 480px) {
+  .podcast-header-title {
+    font-size: 26px;
+  }
+
+  .podcast-image {
+    height: 240px;
+  }
+
+  .podcast-player iframe {
+    height: 160px;
+  }
+}

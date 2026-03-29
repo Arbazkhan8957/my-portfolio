@@ -1,0 +1,91 @@
+@import "../../_globalColor";
+
+:root {
+  --bg-color: #f8f9fc;
+
+  --text-main: #1f1f1f;
+  --text-sub: #666;
+
+  --card-bg: #ffffff;
+  --border: rgba(0, 0, 0, 0.08);
+
+  --shadow:
+    0 4px 10px rgba(0, 0, 0, 0.06),
+    0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.dark-mode {
+  --bg-color: #0d1117;
+
+  --text-main: #ffffff;   /* 🔥 FIX */
+  --text-sub: #a0a0a0;
+
+  --card-bg: #161b22;
+  --border: rgba(255, 255, 255, 0.08);
+
+  --shadow:
+    0 6px 20px rgba(0, 0, 0, 0.6);
+}
+
+.experience-cards-div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1rem 1rem;
+}
+
+.experience-heading {
+  font-size: 56px;
+  font-weight: 500;
+
+  color: var(--text-main);
+
+  line-height: 1.2;
+  margin-bottom: 50px;
+}
+
+.experience-container {
+  display: flex;
+  width: 90%;
+  padding: 20px 10px;
+  margin: 0 auto;
+  margin-top: 1rem;
+
+  background: var(--bg-color);
+}
+
+.experience-container > * {
+  flex: 1;
+}
+
+.experience-cards-div > * {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+
+  box-shadow: var(--shadow);
+
+  padding: 15px;
+
+  transition: 0.3s ease;
+}
+
+.experience-cards-div > *:hover {
+  transform: translateY(-5px);
+}
+
+@media (max-width: 1380px) {
+  .experience-heading {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .experience-heading {
+    font-size: 30px;
+    text-align: center;
+  }
+
+  .experience-container {
+    flex-direction: column;
+  }
+}

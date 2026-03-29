@@ -1,0 +1,141 @@
+@import "../../_globalColor";
+
+:root {
+  --card-bg: #ffffff;
+
+  --text-main: #1f1f1f;
+  --text-sub: #6b7280;
+
+  --border: rgba(0, 0, 0, 0.06);
+
+  --shadow:
+    0 6px 20px rgba(0, 0, 0, 0.06);
+
+  --shadow-hover:
+    0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.dark-mode {
+  --card-bg: #161b22;
+
+  --text-main: #ffffff;
+  --text-sub: #9ca3af;
+
+  --border: rgba(255, 255, 255, 0.08);
+
+  --shadow:
+    0 6px 20px rgba(0, 0, 0, 0.6);
+
+  --shadow-hover:
+    0 15px 40px rgba(37, 117, 252, 0.25);
+}
+
+.dev-icons {
+  padding-left: 0;
+  list-style: none;
+  margin: 0;
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+
+  gap: 22px;
+
+  justify-items: center;
+  align-items: center;
+}
+
+.software-skill-inline {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  padding: 14px 10px;
+
+  border-radius: 14px;
+
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+
+  box-shadow: var(--shadow);
+
+  transition: all 0.3s ease;
+
+  cursor: pointer;
+}
+
+.software-skill-inline > i {
+  font-size: 34px;
+  color: var(--text-sub);
+
+  transition: all 0.3s ease;
+}
+
+.software-skill-inline > p {
+  margin-top: 6px;
+
+  color: var(--text-sub);
+  font-size: 11px;
+
+  white-space: nowrap;
+}
+
+.software-skill-inline:hover {
+  transform: translateY(-6px) scale(1.05);
+  box-shadow: var(--shadow-hover);
+}
+
+.software-skill-inline:hover > i {
+  color: $skillsColor;
+  transform: scale(1.1);
+}
+
+.software-skill-inline:hover > p {
+  color: $skillsColor;
+}
+
+@media (max-width: 1024px) {
+  .dev-icons {
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  }
+
+  .software-skill-inline > i {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .dev-icons {
+    grid-template-columns: repeat(auto-fit, minmax(70px, 1fr));
+    gap: 18px;
+  }
+
+  .software-skill-inline {
+    padding: 12px 8px;
+  }
+
+  .software-skill-inline > i {
+    font-size: 26px;
+  }
+
+  .software-skill-inline > p {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .dev-icons {
+    grid-template-columns: repeat(auto-fit, minmax(65px, 1fr));
+  }
+
+  .software-skill-inline > i {
+    font-size: 24px;
+  }
+
+  .software-skill-inline > p {
+    font-size: 9px;
+  }
+}

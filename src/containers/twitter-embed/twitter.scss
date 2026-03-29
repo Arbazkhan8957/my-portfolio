@@ -1,0 +1,80 @@
+.centerContent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  text-align: center;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.tw-main-div {
+  width: 100%;
+  max-width: 1200px;
+
+  margin: 0 auto 20px;
+  padding: 1.5rem;
+
+  border-radius: 12px;
+
+  background: #f3f4f6;
+
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.06),
+    0 20px 40px rgba(0, 0, 0, 0.05),
+    inset 0 1px 2px rgba(255, 255, 255, 0.9),
+    inset 0 -6px 12px rgba(0, 0, 0, 0.04);
+}
+
+.twitter-component {
+  width: 100%;
+  max-width: 100%;
+
+  padding: 1rem;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  overflow: hidden;
+}
+
+.timeline-Header-title {
+  font-size: 42px;   
+  font-weight: 500 !important;
+  color: #1f2937;
+
+  margin-bottom: 1rem;
+}
+
+.twitter-component iframe {
+  width: 100% !important;
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+
+@media (max-width: 768px) {
+  .centerContent {
+    padding: 1.5rem 0.8rem;
+  }
+
+  .tw-main-div {
+    padding: 1.2rem;
+  }
+
+  .timeline-Header-title {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .tw-main-div {
+    padding: 1rem;
+  }
+
+  .timeline-Header-title {
+    font-size: 22px;
+  }
+}

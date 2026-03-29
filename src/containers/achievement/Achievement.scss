@@ -1,0 +1,66 @@
+@import "../../_globalColor";
+
+:root {
+  --card-bg: #ffffff;
+  --text-main: #1f1f1f;
+  --text-sub: #666;
+
+  --border: rgba(0, 0, 0, 0.08);
+
+  --shadow:
+    0 4px 10px rgba(0, 0, 0, 0.06),
+    0 10px 25px rgba(0, 0, 0, 0.08);
+
+  --shadow-hover:
+    0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.dark-mode {
+  --card-bg: #161b22;
+
+  --text-main: #ffffff;
+  --text-sub: #a0a0a0;
+
+  --border: rgba(255, 255, 255, 0.08);
+
+  --shadow:
+    0 6px 20px rgba(0, 0, 0, 0.6);
+
+  --shadow-hover:
+    0 20px 40px rgba(37, 117, 252, 0.25);
+}
+
+.certificate-card {
+  background: var(--card-bg); /* 🔥 SAME AS SKILLS */
+
+  border: 1px solid var(--border);
+  border-radius: 16px;
+
+  box-shadow: var(--shadow);
+
+  padding: 1.8rem 1.5rem;
+
+  transition: all 0.3s ease;
+
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.certificate-card:hover {
+  transform: translateY(-8px) scale(1.04);
+  box-shadow: var(--shadow-hover);
+}
+
+.card-title {
+  color: var(--text-main); /* 🔥 SAME SYSTEM */
+}
+
+.card-subtitle {
+  color: var(--text-sub);
+}
+
+.certificate-card-footer span.certificate-tag {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+}
